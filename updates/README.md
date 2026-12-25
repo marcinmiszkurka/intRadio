@@ -1,6 +1,8 @@
 # intRadio — aktualizacje Android
 
-Najnowsza wersja: [intRadio 2.0](intRadio_2.0.apk).
+Najnowsza wersja: [intRadio 2.1](intRadio_2.1.apk).
+
+Wersja 2.1: automatyczne dopasowanie pełnoekranowego odtwarzacza do palety logo stacji (tło, tekst, RDS, przyciski, ikony, głośność); wyświetlanie logo, zachowanie kontrastu, automatyczny powrót do klasycznego motywu przy braku logo oraz po wyjściu z pełnego ekranu. Poprawiono odczyt logotypów z katalogu.
 
 Wersja 2.0: Opcje → Bluetooth – samochód. Własne mapowanie pól tytułu, wykonawcy i albumu, podgląd danych, ustawienia domyślne i opcjonalne logo stacji (jeśli dostępne w katalogu) lub ikona intRadio. Zmiany stosowane w bieżącej sesji multimedialnej. Zakres wyświetlania zależy od samochodu.
 
@@ -17,10 +19,10 @@ Przycisk **Update** w aplikacji (od wersji 1.5) sprawdza ten katalog w publiczny
 ## Publikowanie nowej wersji
 
 1. Zbuduj APK z tym samym identyfikatorem pakietu (`pl.mojeradio.app`) i tym samym kluczem podpisującym co dotychczasowe wersje.
-2. Zwiększ `versionCode` oraz `versionName`, np. do 12 oraz 2.1.
-3. Umieść nowy plik w katalogu `updates`, np. `intRadio_2.1.apk`, na domyślnej gałęzi repozytorium.
+2. Zwiększ `versionCode` oraz `versionName`, np. do 13 oraz 2.2.
+3. Umieść nowy plik w katalogu `updates`, np. `intRadio_2.2.apk`, na domyślnej gałęzi repozytorium.
 4. W aplikacji wybierz **Update**. Po pobraniu zweryfikowanego APK potwierdź aktualizację w instalatorze systemu Android. Przy pierwszej instalacji może być wymagane zezwolenie na instalację aplikacji z tego źródła.
 
 Nie publikuj klucza podpisującego, haseł ani plików projektu zawierających te dane.
 
-Wersje 1.1–2.0 są zarchiwizowane w tym katalogu. Pierwszą wersję znajdziesz w [archiwum](../archive/Moje_Radio_1.0.apk).
+Wersje 1.1–2.1 są zarchiwizowane w tym katalogu. Pierwszą wersję znajdziesz w [archiwum](../archive/Moje_Radio_1.0.apk).
