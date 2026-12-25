@@ -1,6 +1,8 @@
 # intRadio — aktualizacje Android
 
-Najnowsza wersja: [intRadio 2.2](intRadio_2.2.apk).
+Najnowsza wersja: [intRadio 2.3](intRadio_2.3.apk).
+
+Wersja 2.3: nowy własny programowy Surround (DSP) dla bezpośrednich strumieni stereo MP3 i AAC ADTS, przetwarzany przed wyjściem audio. Płynna regulacja 0–100%, wygładzanie zmian i ochrona przed przesterowaniem. Nie wymaga systemowego Virtualizera. Źródła mono pozostają mono; pozostałe formaty automatycznie korzystają z odtwarzacza zgodności.
 
 Wersja 2.2: aktualizacja krok po kroku. Po wybraniu Update aplikacja pobiera najbliższą nowszą dostępną wersję; po instalacji otwarcie aplikacji automatycznie wznawia sprawdzanie aż do najnowszej wersji. Android wymaga potwierdzania instalacji. Weryfikacja podpisu pozostaje aktywna.
 
@@ -21,10 +23,10 @@ Przycisk **Update** w aplikacji (od wersji 1.5) sprawdza ten katalog w publiczny
 ## Publikowanie nowej wersji
 
 1. Zbuduj APK z tym samym identyfikatorem pakietu (`pl.mojeradio.app`) i tym samym kluczem podpisującym co dotychczasowe wersje.
-2. Zwiększ `versionCode` oraz `versionName`, np. do 14 oraz 2.3.
-3. Umieść nowy plik w katalogu `updates`, np. `intRadio_2.3.apk`, na domyślnej gałęzi repozytorium.
+2. Zwiększ `versionCode` oraz `versionName`, np. do 15 oraz 2.4.
+3. Umieść nowy plik w katalogu `updates`, np. `intRadio_2.4.apk`, na domyślnej gałęzi repozytorium.
 4. W aplikacji wybierz **Update**. Po pobraniu zweryfikowanego APK potwierdź aktualizację w instalatorze systemu Android. Przy pierwszej instalacji może być wymagane zezwolenie na instalację aplikacji z tego źródła.
 
 Nie publikuj klucza podpisującego, haseł ani plików projektu zawierających te dane.
 
-Wersje 1.1–2.2 są zarchiwizowane w tym katalogu. Pierwszą wersję znajdziesz w [archiwum](../archive/Moje_Radio_1.0.apk).
+Wersje 1.1–2.3 są zarchiwizowane w tym katalogu. Pierwszą wersję znajdziesz w [archiwum](../archive/Moje_Radio_1.0.apk).
