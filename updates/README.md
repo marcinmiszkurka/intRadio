@@ -1,6 +1,8 @@
 # intRadio — aktualizacje Android
 
-Najnowsza wersja: [intRadio 2.6](intRadio_2.6.apk).
+Najnowsza wersja: [intRadio 2.7](intRadio_2.7.apk).
+
+Wersja 2.7: Opcje → Kolory aplikacji. Cztery motywy: Jasny, Ciemny (dotychczasowy), Motyw urządzenia i Granatowy. Zapamiętanie wyboru, zmiana kolorystyki odtwarzacza, listy i equalizera oraz okien dialogowych. Pełny ekran zachowuje dopasowanie do logo stacji.
 
 Wersja 2.6: integracja Android Auto z katalogiem polskich stacji, ulubionymi, własnymi stacjami, ostatnią stacją, wyszukiwaniem oraz sterowaniem i metadanymi wspólnej sesji odtwarzania. W przypadku instalacji spoza Google Play może być konieczne włączenie nieznanych źródeł w ustawieniach deweloperskich Android Auto. Wymaga sprawdzenia na rzeczywistym samochodzie.
 
@@ -29,10 +31,10 @@ Przycisk **Update** w aplikacji (od wersji 1.5) sprawdza ten katalog w publiczny
 ## Publikowanie nowej wersji
 
 1. Zbuduj APK z tym samym identyfikatorem pakietu (`pl.mojeradio.app`) i tym samym kluczem podpisującym co dotychczasowe wersje.
-2. Zwiększ `versionCode` oraz `versionName`, np. do 18 oraz 2.7.
-3. Umieść nowy plik w katalogu `updates`, np. `intRadio_2.7.apk`, na domyślnej gałęzi repozytorium.
+2. Zwiększ `versionCode` oraz `versionName`, np. do 19 oraz 2.8.
+3. Umieść nowy plik w katalogu `updates`, np. `intRadio_2.8.apk`, na domyślnej gałęzi repozytorium.
 4. W aplikacji wybierz **Update**. Po pobraniu zweryfikowanego APK potwierdź aktualizację w instalatorze systemu Android. Przy pierwszej instalacji może być wymagane zezwolenie na instalację aplikacji z tego źródła.
 
 Nie publikuj klucza podpisującego, haseł ani plików projektu zawierających te dane.
 
-Wersje 1.1–2.6 są zarchiwizowane w tym katalogu. Pierwszą wersję znajdziesz w [archiwum](../archive/Moje_Radio_1.0.apk).
+Wersje 1.1–2.7 są zarchiwizowane w tym katalogu. Pierwszą wersję znajdziesz w [archiwum](../archive/Moje_Radio_1.0.apk).
