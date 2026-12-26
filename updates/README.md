@@ -1,6 +1,8 @@
 # intRadio — aktualizacje Android
 
-Najnowsza wersja: [intRadio 2.4](intRadio_2.4.apk).
+Najnowsza wersja: [intRadio 2.5](intRadio_2.5.apk).
+
+Wersja 2.5: po odłączeniu wyjścia Bluetooth podczas słuchania radio wstrzymuje się i oczekuje maksymalnie 30 min na ponowne połączenie z tym samym urządzeniem. Wznawianie jest domyślnie aktywne, można je wyłączyć w Opcjach; ręczne zatrzymanie anuluje oczekiwanie. Android 13+ sprawdza trasę audio przed wznowieniem. Ponowne połączenie ze stacją może odtworzyć reklamę początkową.
 
 Wersja 2.4: własny korektor DSP (10 pasm ±12 dB), 8 presetów, Preamp, Bass Boost, Loudness dostosowany do głośności, płynne zmiany i ograniczanie przesterowania, do 32 nazwanych profili. Migracja poprzedniej krzywej 5-pasmowej. DSP działa w torze MP3/AAC ADTS; w trybie zgodności pozostaje Equalizer systemowy i nie działają dodatkowe efekty programowe.
 
@@ -25,10 +27,10 @@ Przycisk **Update** w aplikacji (od wersji 1.5) sprawdza ten katalog w publiczny
 ## Publikowanie nowej wersji
 
 1. Zbuduj APK z tym samym identyfikatorem pakietu (`pl.mojeradio.app`) i tym samym kluczem podpisującym co dotychczasowe wersje.
-2. Zwiększ `versionCode` oraz `versionName`, np. do 16 oraz 2.5.
-3. Umieść nowy plik w katalogu `updates`, np. `intRadio_2.5.apk`, na domyślnej gałęzi repozytorium.
+2. Zwiększ `versionCode` oraz `versionName`, np. do 17 oraz 2.6.
+3. Umieść nowy plik w katalogu `updates`, np. `intRadio_2.6.apk`, na domyślnej gałęzi repozytorium.
 4. W aplikacji wybierz **Update**. Po pobraniu zweryfikowanego APK potwierdź aktualizację w instalatorze systemu Android. Przy pierwszej instalacji może być wymagane zezwolenie na instalację aplikacji z tego źródła.
 
 Nie publikuj klucza podpisującego, haseł ani plików projektu zawierających te dane.
 
-Wersje 1.1–2.4 są zarchiwizowane w tym katalogu. Pierwszą wersję znajdziesz w [archiwum](../archive/Moje_Radio_1.0.apk).
+Wersje 1.1–2.5 są zarchiwizowane w tym katalogu. Pierwszą wersję znajdziesz w [archiwum](../archive/Moje_Radio_1.0.apk).
